@@ -2,4 +2,4 @@
 
 ## [Documento](https://github.com/abelarismendy/BI-Project1/blob/main/docs/GProy20%20-%20etapa%201.pdf)
 
-## [Datos etiquetados](./result/resultados_etiquetados.csv)
+## [Datos etiquetados](https://github.com/abelarismendy/BI-Project1/blob/main/result/resultados_etiquetados.csv)
