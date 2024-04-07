@@ -2,4 +2,4 @@
 
 ## [Documento]('./docs/GProy20 - etapa 1.pdf')
 
-## [Datos etiquetados](https://google.com)
+## [Datos etiquetados](result/resultados_etiquetados.csv)
