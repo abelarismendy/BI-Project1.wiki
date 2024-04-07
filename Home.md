@@ -4,6 +4,6 @@
 
 ## [Documento](https://github.com/abelarismendy/BI-Project1/blob/main/docs/GProy26-etapa1.pdf)
 
-## [Datos Preparados](https://github.com/abelarismendy/BI-Project1/blob/main/result/datos_preparados.csv)
+## [Datos Preparados](https://github.com/abelarismendy/BI-Project1/blob/main/data/datos_preparados.csv)
 
 ## [Datos Etiquetados](https://github.com/abelarismendy/BI-Project1/blob/main/result/resultados_etiquetados.csv)
